@@ -1,0 +1,344 @@
+{
+  "version": "2026-07-14",
+  "note": "성분 역할·권장량·상호작용은 아래 sourceLabel/sourceUrl의 공신력 기관(미국 국립보건원 영양보충제국 NIH ODS, 식품의약품안전처 등) 정보를 참고한 일반 정보입니다. 개인의 건강 상태·복용 약·식단에 따라 달라질 수 있으며, 이 자료는 의학적 조언이 아닙니다.",
+  "disclaimer": "본 도구는 일반적인 영양 정보를 제공하며 의학적 진단·처방·치료를 대체하지 않습니다. 질환이 있거나 약을 복용 중이거나 임신·수유 중이라면 반드시 의사·약사와 상담하세요.",
+  "categories": [
+    { "key": "combo", "name": "종합·복합", "icon": "💊" },
+    { "key": "vitamin", "name": "비타민", "icon": "🍊" },
+    { "key": "mineral", "name": "미네랄", "icon": "🦴" },
+    { "key": "etc", "name": "기타 기능성", "icon": "🐟" }
+  ],
+  "timings": [
+    { "key": "morning_after", "label": "🌅 아침 식사 직후", "desc": "각성·에너지 대사에 관여하는 성분은 아침에 두는 편이 무난합니다." },
+    { "key": "after_meal", "label": "🍚 식사 직후 (지용성)", "desc": "지용성 성분은 기름기 있는 식사와 함께 먹어야 흡수가 좋아집니다." },
+    { "key": "evening_after", "label": "🌆 저녁 식사 직후", "desc": "위장 자극을 줄이고 흡수를 돕기 위해 식후에 둡니다." },
+    { "key": "empty", "label": "⏳ 공복 (식전 30분~1시간)", "desc": "일부 성분은 공복 흡수가 좋지만, 속이 불편하면 식후로 옮기세요." },
+    { "key": "bedtime", "label": "🌙 자기 전", "desc": "이완·수면에 도움을 주는 성분을 두기도 합니다." }
+  ],
+  "supplements": [
+    {
+      "id": "multivitamin",
+      "name": "종합비타민(멀티비타민)",
+      "category": "combo",
+      "icon": "💊",
+      "nutrients": ["vitaminA", "vitaminB", "vitaminC", "vitaminD", "vitaminE", "zinc", "magnesium"],
+      "timing": "morning_after",
+      "timingNote": "제품마다 함유 성분이 다릅니다. 라벨의 성분·함량을 꼭 확인하세요.",
+      "coupangKey": "multivitamin"
+    },
+    {
+      "id": "calmagd",
+      "name": "칼슘+마그네슘+비타민D (칼마디)",
+      "category": "combo",
+      "icon": "🦴",
+      "nutrients": ["calcium", "magnesium", "vitaminD"],
+      "timing": "bedtime",
+      "timingNote": "칼슘·마그네슘·비타민D가 한 제품에 배합된 복합제입니다.",
+      "coupangKey": "calmagd"
+    },
+    {
+      "id": "vitaminD_supp",
+      "name": "비타민D",
+      "category": "vitamin",
+      "icon": "☀️",
+      "nutrients": ["vitaminD"],
+      "timing": "after_meal",
+      "timingNote": "지용성이라 식사와 함께 먹으면 흡수가 좋아집니다.",
+      "coupangKey": "vitaminD"
+    },
+    {
+      "id": "vitaminC_supp",
+      "name": "비타민C",
+      "category": "vitamin",
+      "icon": "🍊",
+      "nutrients": ["vitaminC"],
+      "timing": "after_meal",
+      "timingNote": "고용량은 한 번에 먹기보다 나눠 먹으면 위장 부담이 적습니다.",
+      "coupangKey": "vitaminC"
+    },
+    {
+      "id": "vitaminB_supp",
+      "name": "비타민B군(비타민B 컴플렉스)",
+      "category": "vitamin",
+      "icon": "🅱️",
+      "nutrients": ["vitaminB"],
+      "timing": "morning_after",
+      "timingNote": "에너지 대사에 관여해 아침에 먹는 경우가 많습니다.",
+      "coupangKey": "vitaminB"
+    },
+    {
+      "id": "vitaminA_supp",
+      "name": "비타민A",
+      "category": "vitamin",
+      "icon": "🥕",
+      "nutrients": ["vitaminA"],
+      "timing": "after_meal",
+      "timingNote": "지용성 비타민입니다. 임신 중에는 과다 섭취에 특히 주의하세요.",
+      "coupangKey": "vitaminA"
+    },
+    {
+      "id": "vitaminE_supp",
+      "name": "비타민E",
+      "category": "vitamin",
+      "icon": "🫒",
+      "nutrients": ["vitaminE"],
+      "timing": "after_meal",
+      "timingNote": "지용성 비타민입니다. 항응고제를 복용 중이면 상담하세요.",
+      "coupangKey": "vitaminE"
+    },
+    {
+      "id": "calcium_supp",
+      "name": "칼슘",
+      "category": "mineral",
+      "icon": "🦴",
+      "nutrients": ["calcium"],
+      "timing": "evening_after",
+      "timingNote": "한 번에 500mg 이하로 나눠 먹으면 흡수가 좋습니다. 철분과는 시간을 나누세요.",
+      "coupangKey": "calcium"
+    },
+    {
+      "id": "magnesium_supp",
+      "name": "마그네슘",
+      "category": "mineral",
+      "icon": "🪨",
+      "nutrients": ["magnesium"],
+      "timing": "bedtime",
+      "timingNote": "근육 이완에 관여해 자기 전에 먹는 경우가 많습니다. 과다 시 설사가 날 수 있습니다.",
+      "coupangKey": "magnesium"
+    },
+    {
+      "id": "iron_supp",
+      "name": "철분",
+      "category": "mineral",
+      "icon": "🩸",
+      "nutrients": ["iron"],
+      "timing": "empty",
+      "timingNote": "공복 흡수가 좋지만 속이 쓰리면 식후로 옮기세요. 칼슘·아연과는 시간을 나누세요.",
+      "coupangKey": "iron"
+    },
+    {
+      "id": "zinc_supp",
+      "name": "아연",
+      "category": "mineral",
+      "icon": "🛡️",
+      "nutrients": ["zinc"],
+      "timing": "after_meal",
+      "timingNote": "공복에 먹으면 속이 메스꺼울 수 있어 식후가 무난합니다.",
+      "coupangKey": "zinc"
+    },
+    {
+      "id": "omega3_supp",
+      "name": "오메가3 (EPA·DHA)",
+      "category": "etc",
+      "icon": "🐟",
+      "nutrients": ["omega3"],
+      "timing": "after_meal",
+      "timingNote": "지용성이라 식사와 함께 먹으면 흡수·트림이 줄어듭니다.",
+      "coupangKey": "omega3"
+    },
+    {
+      "id": "probiotics_supp",
+      "name": "유산균(프로바이오틱스)",
+      "category": "etc",
+      "icon": "🦠",
+      "nutrients": ["probiotics"],
+      "timing": "empty",
+      "timingNote": "제품별 권장 시간이 다릅니다. 라벨 지침을 우선하세요.",
+      "coupangKey": "probiotics"
+    },
+    {
+      "id": "milkthistle_supp",
+      "name": "밀크씨슬(실리마린)",
+      "category": "etc",
+      "icon": "🌿",
+      "nutrients": ["milkthistle"],
+      "timing": "after_meal",
+      "timingNote": "약물 대사에 영향을 줄 수 있어 약 복용 중이면 상담이 필요합니다.",
+      "coupangKey": "milkthistle"
+    },
+    {
+      "id": "lutein_supp",
+      "name": "루테인",
+      "category": "etc",
+      "icon": "👁️",
+      "nutrients": ["lutein"],
+      "timing": "after_meal",
+      "timingNote": "지용성 성분이라 식사와 함께 먹는 편이 좋습니다.",
+      "coupangKey": "lutein"
+    },
+    {
+      "id": "coq10_supp",
+      "name": "코엔자임Q10",
+      "category": "etc",
+      "icon": "⚡",
+      "nutrients": ["coq10"],
+      "timing": "after_meal",
+      "timingNote": "지용성이라 식후 흡수가 좋습니다. 항응고제와 상호작용 가능성이 있습니다.",
+      "coupangKey": "coq10"
+    }
+  ],
+  "nutrients": [
+    {
+      "id": "vitaminD", "name": "비타민D", "icon": "☀️",
+      "role": "칼슘 흡수를 돕고 뼈 건강과 정상적인 면역 기능에 관여합니다.",
+      "dose": "성인 하루 약 10~20µg(400~800IU)이 흔히 권장되며, 혈중 농도·개인차가 큽니다.",
+      "upper": "장기간 상한(성인 100µg·4000IU) 초과 시 고칼슘혈증 등이 생길 수 있습니다.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Vitamin D",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+    },
+    {
+      "id": "vitaminC", "name": "비타민C", "icon": "🍊",
+      "role": "항산화 작용을 하고 콜라겐 합성에 필요하며, 식물성(비헴) 철분 흡수를 돕습니다.",
+      "dose": "성인 권장량은 하루 100mg 안팎입니다.",
+      "upper": "하루 2,000mg을 넘기면 설사·복통 등 위장 증상이 나타날 수 있습니다.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Vitamin C",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+    },
+    {
+      "id": "vitaminB", "name": "비타민B군", "icon": "🅱️",
+      "role": "에너지 대사와 신경 기능 등에 관여하는 여러 수용성 비타민(B1·B2·B6·B12·엽산 등)의 묶음입니다.",
+      "dose": "성분별로 권장량이 다릅니다. 제품 라벨을 확인하세요.",
+      "upper": "고용량 비타민B6를 장기간 복용하면 신경 관련 증상이 보고된 바 있어 주의가 필요합니다.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Vitamin B6",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+    },
+    {
+      "id": "vitaminA", "name": "비타민A", "icon": "🥕",
+      "role": "정상적인 시각, 피부·점막, 면역 기능 유지에 관여합니다.",
+      "dose": "성인 권장량은 하루 약 700~900µg RAE 수준입니다.",
+      "upper": "지용성이라 체내 축적됩니다. 임신 중 과다 섭취는 태아 위험과 연관되어 특히 주의해야 합니다(상한 3,000µg RAE).",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Vitamin A",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+    },
+    {
+      "id": "vitaminE", "name": "비타민E", "icon": "🫒",
+      "role": "지용성 항산화제로 세포막을 산화 손상으로부터 보호하는 데 관여합니다.",
+      "dose": "성인 권장량은 하루 약 15mg(α-토코페롤)입니다.",
+      "upper": "고용량 보충은 출혈 위험을 높일 수 있어, 항응고제 복용자는 상담이 필요합니다(상한 1,000mg).",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Vitamin E",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/"
+    },
+    {
+      "id": "calcium", "name": "칼슘", "icon": "🦴",
+      "role": "뼈와 치아의 구성 성분이며 근육·신경 기능에도 관여합니다.",
+      "dose": "성인 하루 약 700~1,000mg(식이 포함). 한 번에 500mg 이하로 나눠 먹으면 흡수가 좋습니다.",
+      "upper": "상한(성인 2,000~2,500mg) 초과 시 결석 등 위험이 있습니다. 철분 흡수를 방해할 수 있습니다.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Calcium",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+    },
+    {
+      "id": "magnesium", "name": "마그네슘", "icon": "🪨",
+      "role": "300가지 이상의 효소 반응, 근육·신경 기능, 에너지 대사에 관여합니다.",
+      "dose": "성인 권장량은 하루 약 300~400mg(식이 포함)입니다.",
+      "upper": "보충제로 과다 섭취 시 설사가 흔합니다(보충제 상한 성인 350mg 기준).",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Magnesium",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+    },
+    {
+      "id": "iron", "name": "철분", "icon": "🩸",
+      "role": "적혈구의 헤모글로빈 구성 성분으로 산소 운반에 필수입니다.",
+      "dose": "필요량은 성별·연령·임신 여부에 따라 크게 다릅니다. 비타민C와 함께 먹으면 흡수가 좋아집니다.",
+      "upper": "과다 시 변비·위장장애가 흔하고, 다량은 독성이 있습니다. 결핍이 확인되지 않았다면 임의 고용량 복용은 피하세요.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Iron",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+    },
+    {
+      "id": "zinc", "name": "아연", "icon": "🛡️",
+      "role": "면역 기능, 상처 회복, 단백질 합성 등에 관여합니다.",
+      "dose": "성인 권장량은 하루 약 8~11mg입니다.",
+      "upper": "상한(성인 40mg)을 장기간 초과하면 구리 결핍을 유발할 수 있습니다. 철분과 흡수를 두고 경쟁할 수 있습니다.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Zinc",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+    },
+    {
+      "id": "omega3", "name": "오메가3 (EPA·DHA)", "icon": "🐟",
+      "role": "EPA·DHA는 혈중 중성지방·심혈관 건강, 눈·뇌 건강 연구에서 다뤄지는 지방산입니다.",
+      "dose": "제품별 EPA·DHA 함량이 다릅니다. 라벨 기준으로 확인하세요.",
+      "upper": "고용량은 항응고제와 함께일 때 출혈 위험을 높일 수 있어 상담이 필요합니다.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Omega-3",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+    },
+    {
+      "id": "probiotics", "name": "유산균(프로바이오틱스)", "icon": "🦠",
+      "role": "장내 미생물 균형과 배변 활동에 도움을 줄 수 있는 살아 있는 균입니다.",
+      "dose": "제품별 균종·보장 균수(CFU)가 다릅니다. 라벨과 보관 방법(냉장 등)을 확인하세요.",
+      "upper": "면역저하자 등 특정 상태에서는 주의가 필요하므로, 해당된다면 상담하세요.",
+      "sourceLabel": "미국 국립보건원 영양보충제국(NIH ODS) — Probiotics",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/"
+    },
+    {
+      "id": "milkthistle", "name": "밀크씨슬(실리마린)", "icon": "🌿",
+      "role": "실리마린 성분이 간 건강 보조 목적으로 이용되는 식물 추출물입니다.",
+      "dose": "제품별 실리마린 함량이 다릅니다. 라벨을 확인하세요.",
+      "upper": "약물 대사 효소에 영향을 줄 수 있어, 약을 복용 중이라면 의사·약사와 상담이 필요합니다.",
+      "sourceLabel": "미국 국립보건원 국립보완통합건강센터(NCCIH) — Milk Thistle",
+      "sourceUrl": "https://www.nccih.nih.gov/health/milk-thistle"
+    },
+    {
+      "id": "lutein", "name": "루테인", "icon": "👁️",
+      "role": "눈의 황반에 분포하는 카로티노이드로, 눈 건강 목적으로 이용됩니다.",
+      "dose": "제품별 함량이 다릅니다. 라벨을 확인하세요.",
+      "upper": "지용성이라 식사와 함께 흡수가 좋습니다. 흡연자의 고용량 베타카로틴 병용은 별도 주의가 필요합니다.",
+      "sourceLabel": "미국 국립보건원 국립눈연구소(NEI) — AREDS2",
+      "sourceUrl": "https://www.nei.nih.gov/research/clinical-trials/age-related-eye-disease-studies-aredsareds2"
+    },
+    {
+      "id": "coq10", "name": "코엔자임Q10", "icon": "⚡",
+      "role": "세포의 에너지 생성과 항산화에 관여하는 물질입니다.",
+      "dose": "제품별 함량이 다릅니다. 라벨을 확인하세요.",
+      "upper": "혈액 응고 관련 약(와파린 등)과 상호작용 가능성이 보고되어 상담이 필요합니다.",
+      "sourceLabel": "미국 국립보건원 국립보완통합건강센터(NCCIH) — CoQ10",
+      "sourceUrl": "https://www.nccih.nih.gov/health/coenzyme-q10"
+    }
+  ],
+  "interactions": [
+    {
+      "a": "vitaminD", "b": "calcium", "type": "good",
+      "title": "비타민D + 칼슘",
+      "advice": "비타민D는 장에서 칼슘 흡수를 돕습니다. 함께 챙기면 서로 보완이 되는 조합입니다.",
+      "sourceLabel": "NIH ODS — Calcium",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+    },
+    {
+      "a": "iron", "b": "vitaminC", "type": "good",
+      "title": "철분 + 비타민C",
+      "advice": "비타민C는 식물성(비헴) 철분의 흡수를 높여줍니다. 철분제를 비타민C와 함께 먹으면 흡수에 도움이 됩니다.",
+      "sourceLabel": "NIH ODS — Iron",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+    },
+    {
+      "a": "magnesium", "b": "vitaminD", "type": "good",
+      "title": "마그네슘 + 비타민D",
+      "advice": "마그네슘은 비타민D가 몸에서 활성화되는 대사 과정에 관여합니다. 함께 챙기기 무난한 조합입니다.",
+      "sourceLabel": "NIH ODS — Magnesium",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+    },
+    {
+      "a": "calcium", "b": "iron", "type": "avoid",
+      "title": "칼슘 ↔ 철분",
+      "advice": "칼슘은 철분 흡수를 방해할 수 있습니다. 같은 시간에 함께 먹기보다 최소 2시간 이상 간격을 두고 나눠 드세요.",
+      "sourceLabel": "NIH ODS — Iron / Calcium",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+    },
+    {
+      "a": "zinc", "b": "iron", "type": "avoid",
+      "title": "아연 ↔ 철분",
+      "advice": "고용량 아연과 철분을 동시에 먹으면 서로 흡수를 두고 경쟁할 수 있습니다. 시간을 나눠 드시는 편이 좋습니다.",
+      "sourceLabel": "NIH ODS — Zinc",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+    },
+    {
+      "a": "zinc", "b": "calcium", "type": "avoid",
+      "title": "아연 ↔ 칼슘",
+      "advice": "다량의 칼슘은 아연 흡수를 다소 낮출 수 있습니다. 아연 보충이 중요하다면 칼슘과 시간을 나눠 드세요.",
+      "sourceLabel": "NIH ODS — Zinc",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+    }
+  ],
+  "recommendations": [
+    { "ifMissing": "vitaminD", "suppId": "vitaminD_supp", "reason": "실내 생활과 자외선 차단으로 한국인 다수가 부족하기 쉬워 많이 찾는 기본 영양소입니다." },
+    { "ifMissing": "omega3", "suppId": "omega3_supp", "reason": "등푸른 생선 섭취가 적은 식단에서 자주 보충하는 지방산입니다." },
+    { "ifMissing": "magnesium", "suppId": "magnesium_supp", "reason": "가공식품 위주 식단에서 부족하기 쉬워 많이 찾는 미네랄입니다." },
+    { "ifMissing": "probiotics", "suppId": "probiotics_supp", "reason": "장 건강·배변 규칙성에 관심이 있다면 흔히 고려하는 기능성입니다." }
+  ]
+}
